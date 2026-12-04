@@ -389,6 +389,50 @@ mark{background:transparent;color:inherit;box-shadow:inset 0 -.5em 0 color-mix(i
 .pr-pd.r1,.pr-pd.r2,.pr-pd.r3{color:var(--fg)}
 .pr-bar{position:relative;background:var(--soft);border-radius:99px;height:24px;min-width:90px;overflow:hidden}.pr-bar i{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--brand) 55%,transparent);border-radius:99px}.pr-bar b{position:relative;padding-left:10px;line-height:24px}
 .pr-shell.pr-pseudo{position:fixed;inset:0;z-index:9998;margin:0;border:0;border-radius:0;overflow:auto;display:flex;flex-direction:column;-webkit-overflow-scrolling:touch}
+
+.pr-dia{display:flex;gap:12px;align-items:center;margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--bg-soft,#f3f4f8);border:1px dashed currentColor;font-size:.95rem}
+.pr-dia.on{background:linear-gradient(90deg,#e6f6ff,#f0e8ff);color:#1d3a6b;border:1px solid #7fb3ff}
+.pr-dia small{display:block;opacity:.85;margin-top:2px}
+.pr-dg{font-size:1.5rem;letter-spacing:2px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .pr-dia.on{background:linear-gradient(90deg,#16304d,#2b2142);color:#dbe8ff;border-color:#4c78c7}}
+:root[data-theme="dark"] .pr-dia.on{background:linear-gradient(90deg,#16304d,#2b2142);color:#dbe8ff;border-color:#4c78c7}
+.iq-wrap{padding:20px;max-width:860px;margin:0 auto}
+.iq-wrap h3{margin:0 0 8px}
+.iq-note{font-size:.85rem;opacity:.8;margin:10px 0 0}
+.iq-top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+.iq-pb{flex:1;min-width:120px;height:10px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden}
+.iq-pb i{display:block;height:100%;background:var(--brand,#3558c8);transition:width .25s}
+.iq-tm{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.1rem}
+.iq-q{font-size:1.2rem;font-weight:700;line-height:1.5;margin:10px 0 14px}
+.iq-lv{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(127,127,127,.2);margin-bottom:6px}
+.iq-opts{display:grid;gap:10px}
+.iq-opt{font:inherit;text-align:left;cursor:pointer;padding:12px 14px;border-radius:12px;border:2px solid rgba(127,127,127,.4);background:transparent;color:inherit;display:flex;gap:10px;align-items:center}
+.iq-opt b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(127,127,127,.2);flex:none}
+.iq-opt:hover{border-color:var(--brand,#3558c8)}
+.iq-opt.on{border-color:var(--brand,#3558c8);background:rgba(53,88,200,.14);font-weight:700}
+.iq-opt:focus-visible{outline:3px solid var(--brand,#3558c8);outline-offset:2px}
+.iq-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.iq-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.iq-grid button{width:34px;height:34px;border-radius:8px;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;cursor:pointer;font:inherit;font-weight:700}
+.iq-grid button.d{background:var(--brand,#3558c8);color:#fff;border-color:transparent}
+.iq-grid button.cur{outline:3px solid var(--brand,#3558c8);outline-offset:1px}
+.iq-big{text-align:center;padding:10px 0}
+.iq-score{font-size:4rem;font-weight:900;line-height:1;color:var(--brand,#3558c8)}
+.iq-lab{font-size:1.25rem;font-weight:800;margin:6px 0}
+.iq-gauge{position:relative;height:16px;border-radius:99px;margin:18px 8px 6px;background:linear-gradient(90deg,#c0392b,#e0a31b,#2e9e5b,#2455c9,#7a46c2)}
+.iq-gauge i{position:absolute;top:-6px;width:6px;height:28px;border-radius:3px;background:currentColor;box-shadow:0 0 0 2px var(--bg,#fff)}
+.iq-sc{display:flex;justify-content:space-between;font-size:.75rem;opacity:.8;margin:0 8px}
+.iq-stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.iq-stats span{padding:6px 12px;border-radius:99px;background:rgba(127,127,127,.15)}
+.iq-rank{padding:18px;margin-top:18px}
+.iq-rank table{width:100%;border-collapse:collapse}
+.iq-rank th,.iq-rank td{padding:8px 6px;border-bottom:1px solid rgba(127,127,127,.3);text-align:left}
+.iq-rank tr.me{background:rgba(53,88,200,.14);font-weight:700}
+.iq-rv{margin-top:12px}
+.iq-rv li{margin:6px 0}
+.iq-rv .ok{color:#14724a}.iq-rv .no{color:#b3261e}
+@media(max-width:600px){.iq-score{font-size:3rem}.iq-q{font-size:1.05rem}.iq-rank th:nth-child(5),.iq-rank td:nth-child(5){display:none}}
+#iqRank{overflow-x:auto}.iq-rank{max-width:100%;box-sizing:border-box}@media(max-width:600px){.iq-rank th,.iq-rank td{padding:6px 4px;font-size:.85rem}.iq-rank th:nth-child(6),.iq-rank td:nth-child(6){display:none}}
 .kyc{padding:18px;border-top:4px solid var(--c)}.kyc h3{margin:0 0 10px;font-size:1.1rem;color:var(--c)}.kyc .kyb{display:flex;flex-wrap:wrap;gap:8px}.kyc button{font:inherit;font-weight:700;cursor:pointer;border:2px solid var(--c);background:transparent;color:var(--c);border-radius:10px;padding:8px 12px}.kyc button:hover,.kyc button:focus-visible{background:var(--c);color:var(--bg)}.kyc small{display:block;margin:0 0 10px;color:var(--muted);font-size:.82rem}
 </style>
 </head>
@@ -402,7 +446,7 @@ mark{background:transparent;color:inherit;box-shadow:inset 0 -.5em 0 color-mix(i
   <a class="cta" href="#lich">Lịch ôn 8 tuần</a>
 </div></header>
 <nav class="nav" aria-label="Menu chính"><div class="in">
-  <a href="#gioi-thieu">Giới thiệu</a><a href="#mon-hoc">Môn học</a><a href="#cay">Cây kiến thức</a><a href="#de-thi">Tạo đề thi</a><a href="#cuoi-ky">Đề cuối kì I, II</a><a href="#phong-thi-cn">Phòng thi chính thức</a><a href="#phong-thi">Làm đề mẫu</a><a href="#lich">Lịch ôn 8 tuần</a><a href="#huong-dan">Hướng dẫn ôn tập</a>
+  <a href="#gioi-thieu">Giới thiệu</a><a href="#mon-hoc">Môn học</a><a href="#cay">Cây kiến thức</a><a href="#de-thi">Tạo đề thi</a><a href="#cuoi-ky">Đề cuối kì I, II</a><a href="#do-vui">Đố vui IQ</a><a href="#phong-thi-cn">Phòng thi chính thức</a><a href="#phong-thi">Làm đề mẫu</a><a href="#lich">Lịch ôn 8 tuần</a><a href="#huong-dan">Hướng dẫn ôn tập</a>
 </div></nav>
 
 <div class="hero" id="top"><div class="in grid">
@@ -521,6 +565,13 @@ mark{background:transparent;color:inherit;box-shadow:inset 0 -.5em 0 color-mix(i
     </details>
     <p class="msg">Bảng xếp hạng được lưu trên trình duyệt đang dùng. Mỗi học sinh tính điểm cao nhất trong các lần thi. Đây là phòng thi ôn tập, không phải hệ thống chống gian lận.</p>
   </div>
+</div></section>
+
+<section id="do-vui"><div class="in">
+  <h2 class="h">Đố vui trí tuệ</h2>
+  <p class="sub">20 câu đố logic, dãy số, tương tự và tìm điểm khác biệt, độ khó tăng dần. Có chấm điểm, đánh giá theo chỉ số IQ vui và bảng xếp hạng. Mỗi lượt chơi có bộ câu hỏi khác nhau.</p>
+  <div id="iqRoom"></div>
+  <div class="card iq-rank"><h3>Bảng xếp hạng IQ</h3><div id="iqRank"></div></div>
 </div></section>
 
 <section id="phong-thi"><div class="in">
@@ -918,6 +969,11 @@ clearInterval(tmr);clearInterval(tm);
     function recs(){return LS.get("gs_rank",[])}
     function saveRecs(a){LS.set("gs_rank",a)}
     function fmtT(s){var m=Math.floor(s/60),x=s%60;return (m<10?"0":"")+m+":"+(x<10?"0":"")+x}
+    function tier(r){var x=r.m?r.s/r.m*10:0;return x>=9.995?4:x>=9?2:x>=8?1:0}
+    function dKey(r){return norm(r.n)+"|"+norm(r.c)}
+    function diaTotal(r){var best={};recs().forEach(function(x){if(dKey(x)!==dKey(r))return;var t=tier(x);if(!(x.e in best)||t>best[x.e])best[x.e]=t});
+      return Object.keys(best).reduce(function(a,k){return a+best[k]},0)}
+    function diaNew(r){var prev=0;recs().forEach(function(x){if(x.ts!==r.ts&&x.e===r.e&&dKey(x)===dKey(r))prev=Math.max(prev,tier(x))});return Math.max(0,tier(r)-prev)}
     function ranked(eid){
       var best={};
       recs().filter(function(r){return r.e===eid}).forEach(function(r){var k=norm(r.n)+"|"+norm(r.c);var b=best[k];
@@ -977,9 +1033,9 @@ clearInterval(tmr);clearInterval(tm);
         pod='<div class="pr-pod">'+order.map(function(r){var m=r.rk===1?"🥇":r.rk===2?"🥈":"🥉";
           return '<div class="pr-pd r'+r.rk+'"><div class="pr-pn">'+m+'</div><b>'+esc2(r.n)+'</b><span>'+esc2(r.c)+'</span><div class="pr-ps">'+f2(r.s)+'<small>/'+f2(r.m)+'</small></div><em>'+fmtT(r.sec)+'</em></div>'}).join("")+'</div>';
       }
-      $("prRankTbl").innerHTML=a.length?pod+'<table class="pr-tbl"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Lớp</th><th>Điểm</th><th>Đúng</th><th>Thời gian</th><th>Ngày thi</th></tr></thead><tbody>'+a.map(function(r){
+      $("prRankTbl").innerHTML=a.length?pod+'<table class="pr-tbl"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Lớp</th><th>Điểm</th><th>💎</th><th>Đúng</th><th>Thời gian</th><th>Ngày thi</th></tr></thead><tbody>'+a.map(function(r){
         var medal=r.rk===1?"🥇 ":r.rk===2?"🥈 ":r.rk===3?"🥉 ":"";
-        return '<tr'+(meId&&r.ts===meId?' class="me"':'')+'><td class="pr-rk">'+medal+r.rk+'</td><td>'+esc2(r.n)+'</td><td>'+esc2(r.c)+'</td><td><div class="pr-bar"><i style="width:'+Math.max(2,Math.round(100*r.s/(r.m||10)))+'%"></i><b>'+f2(r.s)+'</b></div></td><td>'+r.ok+'/'+r.q+'</td><td>'+fmtT(r.sec)+'</td><td>'+esc2(new Date(r.ts).toLocaleString("vi-VN"))+'</td></tr>'}).join("")+'</tbody></table>':'<p class="msg">Chưa có ai nộp bài đề này.</p>';
+        return '<tr'+(meId&&r.ts===meId?' class="me"':'')+'><td class="pr-rk">'+medal+r.rk+'</td><td>'+esc2(r.n)+'</td><td>'+esc2(r.c)+'</td><td><div class="pr-bar"><i style="width:'+Math.max(2,Math.round(100*r.s/(r.m||10)))+'%"></i><b>'+f2(r.s)+'</b></div></td><td>'+(tier(r)?tier(r)+' 💎':'—')+'</td><td>'+r.ok+'/'+r.q+'</td><td>'+fmtT(r.sec)+'</td><td>'+esc2(new Date(r.ts).toLocaleString("vi-VN"))+'</td></tr>'}).join("")+'</tbody></table>':'<p class="msg">Chưa có ai nộp bài đề này.</p>';
     }
     $("prRankSel").onchange=function(){drawRank()};
     $("prList").addEventListener("click",function(ev){
@@ -1006,7 +1062,7 @@ clearInterval(tmr);clearInterval(tm);
     function startForm(e){
       stop();cur=e;submitted=false;
       $("prRoom").innerHTML='<div class="card pr-wrap pr-intro"><div class="pr-ih"><span class="pill">'+esc2(e.subj||"")+'</span><h3>'+esc2(e.title)+'</h3><p class="msg">'+e.key.length+' câu · '+e.mins+' phút · thang '+f2(ptsOf(e).reduce(function(a,b){return a+b},0))+' điểm</p></div>'
-        +'<ul class="pr-rules"><li><b>Bắt buộc toàn màn hình</b> trong suốt thời gian làm bài (thiết bị không hỗ trợ sẽ dùng chế độ phủ kín màn hình).</li><li>Thoát toàn màn hình hoặc rời khỏi trang thi <b>3 lần</b> bài sẽ được nộp tự động.</li><li>Đồng hồ chạy ngay khi bấm Bắt đầu và <b>tự nộp bài khi hết giờ</b>.</li><li>Đáp án và điểm chỉ hiện sau khi nộp bài.</li></ul>'
+        +'<ul class="pr-rules"><li><b>Bắt buộc toàn màn hình</b> trong suốt thời gian làm bài (thiết bị không hỗ trợ sẽ dùng chế độ phủ kín màn hình).</li><li>Thoát toàn màn hình hoặc rời khỏi trang thi <b>3 lần</b> bài sẽ được nộp tự động.</li><li>Đồng hồ chạy ngay khi bấm Bắt đầu và <b>tự nộp bài khi hết giờ</b>.</li><li>Đáp án và điểm chỉ hiện sau khi nộp bài.</li><li><b>Thưởng kim cương:</b> từ 8 đến dưới 9 điểm được 1 💎, từ 9 đến dưới 10 điểm được 2 💎, 10 điểm được 4 💎. Mỗi đề chỉ tính mức cao nhất em đạt được.</li></ul>'
         +'<div class="fr"><label class="f">Họ và tên<input type="text" id="prName" maxlength="60" placeholder="Nguyễn Văn A" autocomplete="off"></label><label class="f">Lớp / Trường<input type="text" id="prCls" maxlength="40" placeholder="Ví dụ: 7A1" autocomplete="off"></label></div>'
         +'<div class="prow" style="margin-top:14px"><button type="button" class="pgo" id="prStart">Bắt đầu thi (toàn màn hình)</button><button type="button" class="pbtn" id="prCancel">Đóng</button></div><p class="msg err" id="prErr"></p></div>';
       $("prCancel").onclick=function(){$("prRoom").innerHTML=""};
@@ -1105,6 +1161,9 @@ clearInterval(tmr);clearInterval(tm);
       var f0=card.querySelector(".pr-opt,.pr-in2,.pr-in");if(f0&&f0.focus)f0.focus({preventScroll:true});
     }
     function gradeLabel(s,m){var p=s/m*100;return p>=90?["Xuất sắc","#14724a"]:p>=80?["Giỏi","#0b6b8a"]:p>=65?["Khá","#7a46c2"]:p>=50?["Trung bình","#b86e00"]:["Cần cố gắng","#b3261e"]}
+    function dBox(r){var t=tier(r),n=diaNew(r),tot=diaTotal(r);
+      var msg=t?(n?'Chúc mừng! Em nhận được <b>'+n+' 💎</b> từ bài thi này.':'Bài này đạt mức '+t+' 💎 nhưng trước đây em đã đạt mức bằng hoặc cao hơn, nên chưa cộng thêm.'):'Đạt từ 8 điểm để nhận kim cương (8–dưới 9: 1 💎, từ 9: 2 💎, 10 điểm: 4 💎).';
+      return '<div class="pr-dia'+(t?' on':'')+'"><span class="pr-dg">'+(t?'💎'.repeat(Math.min(t,4)):'💎')+'</span><div>'+msg+'<small>Tổng kim cương của em: <b>'+tot+' 💎</b></small></div></div>'}
     function showResult(e,r,det,P,why){
       var rk=ranked(e.id),me=rk.filter(function(x){return norm(x.n)===norm(r.n)&&norm(x.c)===norm(r.c)})[0];
       var gl=gradeLabel(r.s,r.m),pct=Math.round(100*r.s/r.m);
@@ -1115,7 +1174,7 @@ clearInterval(tmr);clearInterval(tm);
       var note=why==="time"?"Hết giờ, bài đã được nộp tự động.":why==="viol"?"Thoát toàn màn hình quá 3 lần, bài đã được nộp tự động.":"";
       $("prRoom").innerHTML='<div class="card pr-wrap" id="prRes"><div class="pr-resh"><div class="pr-ring" style="--p:'+pct+';--c:'+gl[1]+'"><div><b>'+f2(r.s)+'</b><small>/ '+f2(r.m)+'</small></div></div>'
         +'<div><h3 style="margin:0">'+esc2(r.n)+' · '+esc2(r.c)+'</h3><div class="pr-gl" style="color:'+gl[1]+'">'+gl[0]+'</div><p class="msg">'+esc2(e.title)+'</p>'+(note?'<p class="msg err">'+note+'</p>':'')
-        +'<div class="pr-stats"><span>Số câu đúng <b>'+r.ok+'/'+r.q+'</b></span><span>Thời gian làm <b>'+fmtT(r.sec)+'</b></span><span>Xếp hạng <b>'+(me?me.rk+'/'+rk.length:'—')+'</b></span><span>Thoát toàn màn hình <b>'+viol+'</b></span><span>Chuyển tab <b>'+tabs+'</b></span></div></div></div>'
+        +dBox(r)+'<div class="pr-stats"><span>Số câu đúng <b>'+r.ok+'/'+r.q+'</b></span><span>Thời gian làm <b>'+fmtT(r.sec)+'</b></span><span>Xếp hạng <b>'+(me?me.rk+'/'+rk.length:'—')+'</b></span><span>Thoát toàn màn hình <b>'+viol+'</b></span><span>Chuyển tab <b>'+tabs+'</b></span></div></div></div>'
         +'<div class="tbl"><table class="pr-tbl"><thead><tr><th>Câu</th><th>Đáp án</th><th>Kết quả</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
         +'<div class="pr-tools"><button type="button" class="pbtn" id="prCopy">Sao chép mã kết quả</button><button type="button" class="pbtn" id="prAgain">Thi lại</button><button type="button" class="pbtn" id="prShowRank">Xem bảng xếp hạng</button></div><p class="msg">Mã kết quả dùng để gửi cho giáo viên gộp vào bảng xếp hạng chung.</p></div>';
       $("prCopy").onclick=function(){var b=this;function d(m){b.textContent=m;setTimeout(function(){b.textContent="Sao chép mã kết quả"},1800)}
@@ -1159,6 +1218,82 @@ clearInterval(tmr);clearInterval(tm);
       $("prForm").reset();pendImgs=[];drawList();
     });
     drawList();
+  })();
+
+  /* đố vui IQ */
+  (function(){
+    var $=function(i){return document.getElementById(i)};
+    var LSg=function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+    var LSs=function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+    function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+    function ri(a,b){return a+Math.floor(Math.random()*(b-a+1))}
+    function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=ri(0,i),t=a[i];a[i]=a[j];a[j]=t}return a}
+    function fmt(s){var m=Math.floor(s/60),x=s%60;return (m<10?"0":"")+m+":"+(x<10?"0":"")+x}
+    // [đề, [4 đáp án, đáp án đúng đầu tiên], độ khó]
+    var AN=[["Chim : Bay = Cá : ?",["Bơi","Chạy","Bò","Nhảy"],1],["Mắt : Nhìn = Tai : ?",["Nghe","Ngửi","Nói","Chạm"],1],["Bác sĩ : Bệnh viện = Giáo viên : ?",["Trường học","Chợ","Nhà hát","Công viên"],1],["Nóng : Lạnh = Sáng : ?",["Tối","Đỏ","Nhẹ","Mềm"],1],["Bút : Viết = Dao : ?",["Cắt","Đọc","Hát","Nấu"],1],["Gà : Trứng = Bò : ?",["Sữa","Len","Mật","Tơ"],1],["Việt Nam : Hà Nội = Nhật Bản : ?",["Tokyo","Seoul","Bắc Kinh","Bangkok"],1],["Lớn : Bé = Cao : ?",["Thấp","Dài","Xa","Nặng"],1],["Chân : Giày = Tay : ?",["Găng tay","Mũ","Áo","Kính"],1],["Thuyền : Sông = Máy bay : ?",["Bầu trời","Đường ray","Đồi","Hang"],1],["Hạt : Cây = Trứng : ?",["Gà con","Bát","Rổ","Lông"],1],["Hình tam giác : 3 cạnh = Hình vuông : ?",["4 cạnh","5 cạnh","2 cạnh","6 cạnh"],1],["Giờ : Phút = Phút : ?",["Giây","Ngày","Tuần","Năm"],2],["Lúa : Gạo = Lúa mì : ?",["Bột mì","Đường","Muối","Sữa"],2],["Kilôgam : Khối lượng = Mét : ?",["Chiều dài","Thời gian","Nhiệt độ","Diện tích"],2],["Chìa khoá : Ổ khoá = Mật khẩu : ?",["Tài khoản","Bàn phím","Chuột","Loa"],2],["Số 2 : Số 8 = Số 3 : ?",["27","9","12","24"],3],["Số 3 : Số 9 = Số 5 : ?",["25","15","10","30"],3],["AB : BA = 12 : ?",["21","13","24","11"],2],["Thế kỉ : Năm = Năm : ?",["Tháng","Tuần","Giờ","Phút"],2]];
+    var OD=[["Chọn từ khác loại với các từ còn lại:",["Cà rốt","Táo","Cam","Chuối"],1],["Chọn từ khác loại với các từ còn lại:",["Sông Hồng","Hà Nội","Huế","Đà Nẵng"],1],["Chọn số khác loại với các số còn lại:",["9","2","4","6"],1],["Chọn từ khác loại với các từ còn lại:",["Ngọt","Đỏ","Xanh","Vàng"],1],["Chọn từ khác loại với các từ còn lại:",["Tháng Ba","Thứ Hai","Thứ Tư","Chủ nhật"],1],["Chọn từ khác loại với các từ còn lại:",["Tivi","Violon","Piano","Guitar"],1],["Chọn từ khác loại với các từ còn lại:",["Bút","Nhiệt kế","Thước","Cân"],1],["Chọn từ khác loại với các từ còn lại:",["Cá heo","Cá mập","Cá ngừ","Cá rô"],2],["Chọn từ khác loại với các từ còn lại:",["Khối lập phương","Hình vuông","Hình tròn","Tam giác"],2],["Chọn số khác loại với các số còn lại:",["30","16","25","36"],2],["Chọn từ khác loại với các từ còn lại:",["Lim","Sắt","Đồng","Nhôm"],2],["Chọn số khác loại với các số còn lại:",["25","12","18","24"],2],["Chọn từ khác loại với các từ còn lại:",["Mặt Trăng","Sao Hoả","Trái Đất","Sao Kim"],2],["Chọn số khác loại với các số còn lại:",["50","81","64","49"],2],["Chọn số khác loại với các số còn lại:",["9","3","5","7"],2]];
+    var LG=[["Nếu mọi con mèo đều là động vật và Tom là một con mèo thì kết luận nào đúng?",["Tom là động vật","Tom là con chó","Mọi động vật đều là mèo","Tom không phải động vật"],1],["An cao hơn Bình, Bình cao hơn Chi. Ai thấp nhất?",["Chi","An","Bình","Không xác định được"],1],["Một số nhân 3 rồi cộng 4 được 25. Số đó là:",["7","8","9","6"],1],["Hôm kia là thứ Sáu. Ngày mai là thứ mấy?",["Thứ Hai","Thứ Ba","Chủ nhật","Thứ Bảy"],2],["Có 15 con gà và thỏ, tổng cộng 40 cái chân. Có bao nhiêu con thỏ?",["5","10","8","6"],2],["Tuổi mẹ gấp 4 lần tuổi con, tổng hai mẹ con là 40 tuổi. Con bao nhiêu tuổi?",["8","10","6","12"],2],["Bốn bạn xếp hàng: Dũng đứng đầu, An đứng trước Bình, Chi đứng sau Bình. Ai đứng thứ ba?",["Bình","An","Chi","Dũng"],2],["Trong một cuộc đua, bạn vượt qua người đang đứng thứ hai. Bây giờ bạn đứng thứ mấy?",["Thứ hai","Thứ nhất","Thứ ba","Thứ tư"],2],["Có 3 quả táo, bạn lấy đi 2 quả. Bạn đang có bao nhiêu quả táo?",["2","1","3","0"],2],["Một thanh gỗ dài 12 m được cắt thành các đoạn dài 3 m. Cần cắt bao nhiêu lần?",["3","4","2","12"],2],["Có 5 người, hai người bất kì bắt tay nhau đúng một lần. Có tất cả bao nhiêu cái bắt tay?",["10","5","20","15"],2],["Lan có số kẹo gấp đôi Mai. Nếu Lan cho Mai 6 viên thì hai bạn bằng nhau. Lúc đầu Lan có bao nhiêu viên?",["24","18","30","12"],3],["Vòi A chảy đầy bể trong 6 giờ, vòi B chảy đầy bể trong 3 giờ. Mở cả hai vòi thì sau mấy giờ bể đầy?",["2 giờ","3 giờ","4,5 giờ","9 giờ"],3],["Hôm nay là thứ Tư. 100 ngày nữa là thứ mấy?",["Thứ Sáu","Thứ Năm","Thứ Bảy","Thứ Tư"],3],["Ngày 1 tháng 3 là thứ Hai (năm có tháng 3 dài 31 ngày). Ngày 1 tháng 4 cùng năm là thứ mấy?",["Thứ Năm","Thứ Ba","Thứ Tư","Thứ Sáu"],3],["Có 8 quả bóng giống hệt nhau, trong đó một quả nặng hơn. Dùng cân thăng bằng, ít nhất mấy lần cân để chắc chắn tìm ra quả nặng?",["2","1","3","4"],3],["Nếu 5 máy làm 5 sản phẩm trong 5 phút thì 100 máy làm 100 sản phẩm trong bao nhiêu phút?",["5","100","20","1"],3]];
+    AN=AN.concat([["Ngón tay : Bàn tay = Ngón chân : ?",["Bàn chân","Cẳng tay","Đầu gối","Cổ chân"],2],["Ong : Tổ = Chim : ?",["Tổ","Hang","Ao","Rạ"],1],["Nhà : Phòng = Sách : ?",["Chương","Bìa","Bút","Bàn"],2],["Sáng : Mặt Trời = Đêm : ?",["Mặt Trăng","Mây","Gió","Sương"],1],["Trăm : 100 = Nghìn : ?",["1000","10","10000","100"],1],["Đông : Tây = Bắc : ?",["Nam","Đông","Tây","Trung"],1],["Răng : Nhai = Chân : ?",["Đi","Nhìn","Nghe","Viết"],1],["Xuân : Hạ = Thu : ?",["Đông","Hạ","Xuân","Tết"],2],["Số 6 : 36 = Số 7 : ?",["49","42","14","77"],2],["Tam giác : 180° = Hình vuông : ?",["360°","180°","90°","270°"],2],["Tháng 1 : Tháng 3 = Thứ Hai : ?",["Thứ Tư","Thứ Ba","Thứ Sáu","Chủ nhật"],2],["Số 4 : 16 = Số 9 : ?",["81","18","36","27"],2],["Cân : Kilôgam = Đồng hồ : ?",["Giờ","Mét","Lít","Độ"],2],["Hà Nội : Việt Nam = Paris : ?",["Pháp","Ý","Đức","Anh"],2],["Nòng nọc : Ếch = Sâu bướm : ?",["Bướm","Ong","Chim","Kiến"],2],["Giờ : 60 phút = Ngày : ?",["24 giờ","60 giờ","12 giờ","100 giờ"],1],["Tháng 4 : 30 ngày = Tháng 5 : ?",["31 ngày","30 ngày","28 ngày","29 ngày"],2],["A : 1 = C : ?",["3","2","4","26"],2],["ACE : BDF = KMO : ?",["LNP","LMN","KNP","LNO"],3],["ABC : CBA = 123 : ?",["321","231","132","312"],3],["2 : 6 = 4 : 20 = 6 : ?",["42","36","30","24"],3],["1 : 8 = 2 : 27 = 3 : ?",["64","81","125","36"],3],["3 : 10 = 4 : 17 = 5 : ?",["26","25","22","30"],3],["ZYX : XYZ = 987 : ?",["789","897","978","798"],3],["Nước : H2O = Muối ăn : ?",["NaCl","CO2","O2","NH3"],3]]);
+    OD=OD.concat([["Chọn từ khác loại với các từ còn lại:",["Cá","Gà","Vịt","Ngan"],1],["Chọn từ khác loại với các từ còn lại:",["Mưa","Bàn","Ghế","Tủ"],1],["Chọn từ khác loại với các từ còn lại:",["Buổi sáng","Mùa hè","Mùa đông","Mùa xuân"],1],["Chọn số khác loại với các số còn lại:",["8","1","3","5"],1],["Chọn từ khác loại với các từ còn lại:",["Bát","Áo","Quần","Mũ"],1],["Chọn từ khác loại với các từ còn lại:",["Cái nón","Xe máy","Ô tô","Máy bay"],1],["Chọn từ khác loại với các từ còn lại:",["Giường","Tay","Chân","Đầu"],1],["Chọn đơn vị khác loại với các đơn vị còn lại:",["Kg","Cm","Mm","Km"],1],["Chọn số khác loại với các số còn lại:",["30","14","21","28"],2],["Chọn hình khác loại với các hình còn lại:",["Hình tròn","Hình vuông","Hình chữ nhật","Hình thoi"],2],["Chọn con vật khác loại với các con vật còn lại:",["Sư tử","Thỏ","Hươu","Bò"],2],["Chọn số khác loại với các số còn lại:",["15","11","13","17"],2],["Chọn chất khác loại với các chất còn lại:",["Sắt","Oxy","Nitơ","Hiđrô"],2],["Chọn số khác loại với các số còn lại:",["350","100","200","300"],2],["Chọn nước khác loại với các nước còn lại:",["Nhật Bản","Lào","Cam-pu-chia","Thái Lan"],2],["Chọn con vật khác loại với các con vật còn lại:",["Dơi","Chim sẻ","Bồ câu","Chim cút"],2],["Chọn từ khác loại với các từ còn lại:",["Sông Seine","Hà Nội","Paris","Tokyo"],2],["Chọn từ khác loại với các từ còn lại:",["Phân số","Cộng","Trừ","Nhân"],2]]);
+    LG=LG.concat([["Bình có 5 viên bi, cho bạn 2 viên. Bình còn mấy viên?",["3","7","2","5"],1],["Một tuần có 7 ngày. 3 tuần có bao nhiêu ngày?",["21","14","24","10"],1],["Số liền sau của 99 là:",["100","98","101","90"],1],["Hôm nay là thứ Ba. Ngày mai là thứ mấy?",["Thứ Tư","Thứ Hai","Thứ Năm","Thứ Sáu"],1],["Một hình vuông có cạnh 5 cm. Chu vi hình vuông là:",["20 cm","25 cm","10 cm","15 cm"],1],["Mỗi hộp có 6 chiếc bút. 4 hộp có bao nhiêu chiếc bút?",["24","10","20","18"],1],["Hà có 12 viên kẹo, Lan có nhiều hơn Hà 5 viên. Cả hai bạn có bao nhiêu viên kẹo?",["29","17","22","24"],2],["Một số nhân đôi lên rồi trừ 3 được 11. Số đó là:",["7","8","6","14"],2],["Đồng hồ chỉ đúng 3 giờ. Góc giữa kim giờ và kim phút là:",["90°","60°","180°","30°"],2],["An, Bình, Chi mỗi người cầm một quả: táo, cam hoặc lê. An không cầm táo cũng không cầm cam. Bình không cầm táo. Ai cầm táo?",["Chi","An","Bình","Không xác định được"],2],["Trung bình cộng của 4 số là 10. Tổng của 4 số đó là:",["40","14","20","10"],2],["Lớp có 30 học sinh, trong đó 18 bạn nữ. Số bạn nam chiếm bao nhiêu phần trăm?",["40%","60%","30%","12%"],2],["Xe đi 60 km mỗi giờ. Đi quãng đường 150 km mất bao lâu?",["2,5 giờ","2 giờ","3 giờ","3,5 giờ"],2],["Số lớn nhất có hai chữ số khác nhau là:",["98","99","90","89"],2],["Số nhỏ nhất có ba chữ số khác nhau là:",["102","100","101","123"],2],["Hai số có tổng bằng 50 và hiệu bằng 10. Số lớn là:",["30","20","25","40"],3],["Một người đi từ A đến B với vận tốc 40 km/h, rồi quay về với vận tốc 60 km/h. Vận tốc trung bình cả đi lẫn về là:",["48 km/h","50 km/h","45 km/h","52 km/h"],3],["Có 10 người, hai người bất kì gặp nhau đúng một lần. Có tất cả bao nhiêu cuộc gặp?",["45","90","20","100"],3],["Bố 36 tuổi, con 6 tuổi. Sau bao nhiêu năm thì tuổi bố gấp 3 lần tuổi con?",["9 năm","6 năm","12 năm","15 năm"],3],["Cắt một chiếc bánh bằng 3 nhát cắt thẳng. Nhiều nhất được bao nhiêu miếng?",["7","6","8","9"],3],["Cần bao nhiêu chữ số để đánh số các trang sách từ 1 đến 100?",["192","200","190","189"],3],["Người nông dân có 17 con cừu, tất cả trừ 9 con chạy mất. Còn lại mấy con?",["9","8","17","26"],3],["Nếu 3 con mèo bắt 3 con chuột trong 3 phút thì 9 con mèo bắt 9 con chuột trong bao nhiêu phút?",["3","9","1","27"],3],["Tổng của ba số lẻ liên tiếp là 27. Số lớn nhất trong ba số là:",["11","9","13","7"],3],["Số nhỏ nhất lớn hơn 1, chia cho 2, 3 và 5 đều dư 1 là:",["31","7","11","61"],3]]);
+    function opts(ans){var wrong=[];var t=0;while(wrong.length<3&&t++<50){var c=ans+ri(-9,9);if(c>0&&c!==ans&&wrong.indexOf(c)<0)wrong.push(c)}return [ans].concat(wrong).map(String)}
+    function gen(kind){
+      var a,d,r,s,i,L,q,ans,seq;
+      if(kind===1){a=ri(2,20);d=ri(2,9);seq=[0,1,2,3,4].map(function(k){return a+d*k});ans=a+d*5;return ["Số tiếp theo của dãy: "+seq.join(", ")+", ?",opts(ans),1]}
+      if(kind===2){a=ri(1,5);r=ri(2,3);seq=[0,1,2,3].map(function(k){return a*Math.pow(r,k)});ans=a*Math.pow(r,4);return ["Số tiếp theo của dãy: "+seq.join(", ")+", ?",opts(ans),2]}
+      if(kind===3){a=ri(1,10);seq=[a];for(i=1;i<5;i++)seq.push(seq[i-1]+i);ans=seq[4]+5;return ["Số tiếp theo của dãy: "+seq.join(", ")+", ?",opts(ans),2]}
+      if(kind===4){a=ri(1,9);var b=ri(20,40),da=ri(2,5),db=ri(2,5);seq=[a,b,a+da,b+db,a+2*da,b+2*db];ans=a+3*da;return ["Số còn thiếu ở vị trí dấu ? trong dãy: "+seq.join(", ")+", ?",opts(ans),3]}
+      if(kind===5){var n=ri(2,6);return ["Nếu "+n+" → "+n*(n+1)+", "+(n+1)+" → "+(n+1)*(n+2)+", "+(n+2)+" → "+(n+2)*(n+3)+" thì "+(n+3)+" → ?",opts((n+3)*(n+4)),3]}
+      if(kind===7){d=ri(1,9)*2;var sm=d+2*ri(5,30);return ["Hai số có tổng bằng "+sm+" và hiệu bằng "+d+". Số lớn là:",opts((sm+d)/2),3]}
+      if(kind===8){var y=ri(2,12)*20,pc=[10,20,25,40,50][ri(0,4)];return [pc+"% của "+y+" là:",opts(y*pc/100),2]}
+      if(kind===9){var k1=ri(3,9),k2=ri(3,9);return ["Mỗi hộp có "+k1+" chiếc bánh. "+k2+" hộp như vậy có tất cả bao nhiêu chiếc bánh?",opts(k1*k2),1]}
+      var sets=[[[1,4,9,16,25],36,"bình phương"],[[1,8,27,64],125,"lập phương"],[[2,3,5,7,11],13,"số nguyên tố"],[[1,1,2,3,5,8],13,"cộng hai số liền trước"]];
+      s=sets[ri(0,3)];return ["Số tiếp theo của dãy: "+s[0].join(", ")+", ?",opts(s[1]),3]}
+    var SEEN=LSg("gs_iq_seen",[]);
+    function seenIdx(t){return SEEN.lastIndexOf(t)}
+    function pick(bank,lv,n){var pool=shuf(bank.filter(function(x){return x[2]===lv}));
+      pool.sort(function(x,y){return seenIdx(x[0]+"|"+x[1][0])-seenIdx(y[0]+"|"+y[1][0])});return pool.slice(0,n)}
+    function genU(kinds){var q,t=0;do{q=gen(kinds[ri(0,kinds.length-1)])}while(seenIdx(q[0]+"|"+q[1][0])>=0&&t++<30);return q}
+    function build(){
+      var qs=[genU([1,9]),genU([1,9])].concat(pick(AN,1,2),pick(OD,1,2),pick(LG,1,1));
+      qs=qs.concat([genU([2,3]),genU([3,8])],pick(AN,2,2),pick(OD,2,2),pick(LG,2,2));
+      qs=qs.concat([genU([4,5,6,7]),genU([4,5,6,7])],pick(LG,3,2),pick(AN,3,1));
+      qs.forEach(function(x){SEEN.push(x[0]+"|"+x[1][0])});SEEN=SEEN.slice(-260);LSs("gs_iq_seen",SEEN);
+      return qs.map(function(x){var o=x[1].slice(),c=o[0],sh=shuf(o);return {q:x[0],o:sh,k:sh.indexOf(c),d:x[2]}})}
+    function label(iq){return iq>=145?["Thiên tài","#7a46c2"]:iq>=130?["Xuất sắc","#2455c9"]:iq>=115?["Khá cao","#2e9e5b"]:iq>=100?["Trung bình khá","#4c8f2e"]:iq>=85?["Trung bình","#b86e00"]:["Cần luyện thêm","#c0392b"]}
+    function calc(qs,ans){var w=0,t=0,ok=0;qs.forEach(function(q,i){t+=q.d;if(ans[i]===q.k){w+=q.d;ok++}});var adj=Math.max(0,(w/t-0.25)/0.75);return {iq:Math.round(70+80*adj),ok:ok}}
+    function recs(){return LSg("gs_iq",[])}
+    function rank(){var best={};recs().forEach(function(r){var k=r.n.toLowerCase().trim()+"|"+r.c.toLowerCase().trim();var b=best[k];if(!b||r.iq>b.iq||(r.iq===b.iq&&r.sec<b.sec))best[k]=r});
+      var a=Object.keys(best).map(function(k){return best[k]});a.sort(function(x,y){return y.iq-x.iq||x.sec-y.sec||(x.ts<y.ts?-1:1)});var rk=0;a.forEach(function(r,i){if(i===0||r.iq!==a[i-1].iq||r.sec!==a[i-1].sec)rk=i+1;r.rk=rk});return a}
+    function drawRank(me){var a=rank();
+      $("iqRank").innerHTML=a.length?'<table><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Lớp</th><th>IQ</th><th>Đúng</th><th>Thời gian</th></tr></thead><tbody>'+a.slice(0,50).map(function(r){var m=r.rk===1?"🥇 ":r.rk===2?"🥈 ":r.rk===3?"🥉 ":"";return '<tr'+(me&&r.ts===me?' class="me"':'')+'><td>'+m+r.rk+'</td><td>'+esc(r.n)+'</td><td>'+esc(r.c)+'</td><td><b>'+r.iq+'</b></td><td>'+r.ok+'/20</td><td>'+fmt(r.sec)+'</td></tr>'}).join("")+'</tbody></table>':'<p class="msg">Chưa có ai chơi. Hãy là người đầu tiên!</p>'}
+    var QS=[],ans=[],qi=0,t0=0,tm=null,LIMIT=20*60,player=null;
+    function intro(){clearInterval(tm);
+      $("iqRoom").innerHTML='<div class="card iq-wrap"><h3>Sẵn sàng thử thách?</h3><p>20 câu, 20 phút. Câu càng khó càng được nhiều điểm. Em có thể quay lại sửa đáp án trước khi nộp.</p><div class="fr"><label class="f">Họ và tên<input type="text" id="iqName" maxlength="60" placeholder="Nguyễn Văn A" autocomplete="off"></label><label class="f">Lớp / Trường<input type="text" id="iqCls" maxlength="40" placeholder="Ví dụ: 6A1" autocomplete="off"></label></div><div class="iq-act"><button type="button" class="pgo" id="iqGo">Bắt đầu chơi</button></div><p class="msg err" id="iqErr"></p><p class="iq-note">Chỉ số IQ ở đây chỉ mang tính giải trí, tính từ điểm của trò chơi này. Đây không phải bài kiểm tra IQ chính thức.</p></div>';
+      $("iqGo").onclick=function(){var n=$("iqName").value.trim();if(!n){$("iqErr").textContent="Hãy nhập họ và tên.";return}player={n:n,c:$("iqCls").value.trim()||"—"};start()}}
+    function start(){QS=build();ans=QS.map(function(){return -1});qi=0;t0=Date.now();clearInterval(tm);tm=setInterval(tick,1000);draw()}
+    function tick(){var left=LIMIT-Math.round((Date.now()-t0)/1000);var el=$("iqTm");if(!el){clearInterval(tm);return}if(left<=0){fin();return}el.textContent=fmt(left)}
+    function draw(){var q=QS[qi],done=ans.filter(function(x){return x>=0}).length;
+      $("iqRoom").innerHTML='<div class="card iq-wrap"><div class="iq-top"><b>Câu '+(qi+1)+'/20</b><div class="iq-pb"><i style="width:'+(100*done/20)+'%"></i></div><span class="iq-tm" id="iqTm" role="timer">'+fmt(Math.max(0,LIMIT-Math.round((Date.now()-t0)/1000)))+'</span></div>'
+        +'<span class="iq-lv">'+["","Dễ","Vừa","Khó"][q.d]+'</span><div class="iq-q">'+esc(q.q)+'</div><div class="iq-opts" role="group">'+q.o.map(function(o,j){return '<button type="button" class="iq-opt'+(ans[qi]===j?' on':'')+'" data-o="'+j+'"><b>'+"ABCD"[j]+'</b><span>'+esc(o)+'</span></button>'}).join("")+'</div>'
+        +'<div class="iq-act"><button type="button" class="pbtn" id="iqPrev"'+(qi?'':' disabled')+'>‹ Câu trước</button><button type="button" class="pbtn" id="iqNext"'+(qi<19?'':' disabled')+'>Câu sau ›</button><button type="button" class="pgo" id="iqSub">Nộp bài</button></div>'
+        +'<div class="iq-grid">'+QS.map(function(_,i){return '<button type="button" data-n="'+i+'" class="'+(ans[i]>=0?'d ':'')+(i===qi?'cur':'')+'" aria-label="Câu '+(i+1)+'">'+(i+1)+'</button>'}).join("")+'</div></div>';
+      var R=$("iqRoom");
+      R.querySelectorAll(".iq-opt").forEach(function(b){b.onclick=function(){ans[qi]=+b.dataset.o;if(qi<19){qi++}draw()}});
+      R.querySelectorAll(".iq-grid button").forEach(function(b){b.onclick=function(){qi=+b.dataset.n;draw()}});
+      $("iqPrev").onclick=function(){if(qi>0){qi--;draw()}};$("iqNext").onclick=function(){if(qi<19){qi++;draw()}};
+      $("iqSub").onclick=function(){var un=ans.filter(function(x){return x<0}).length;if(un&&!confirm("Còn "+un+" câu chưa trả lời. Nộp bài ngay?"))return;fin()}}
+    function fin(){clearInterval(tm);var sec=Math.min(LIMIT,Math.round((Date.now()-t0)/1000)),c=calc(QS,ans),lb=label(c.iq);
+      var r={n:player.n,c:player.c,iq:c.iq,ok:c.ok,sec:sec,ts:new Date().toISOString()};var a=recs();a.push(r);LSs("gs_iq",a);
+      var pos=Math.min(100,Math.max(0,(c.iq-70)/80*100)),rk=rank().filter(function(x){return x.ts===r.ts||(x.n.toLowerCase()===r.n.toLowerCase()&&x.c.toLowerCase()===r.c.toLowerCase())})[0];
+      $("iqRoom").innerHTML='<div class="card iq-wrap"><div class="iq-big"><div class="msg">'+esc(r.n)+' · '+esc(r.c)+'</div><div class="iq-score" style="color:'+lb[1]+'">'+c.iq+'</div><div class="iq-lab" style="color:'+lb[1]+'">'+lb[0]+'</div>'
+        +'<div class="iq-gauge" style="color:'+lb[1]+'"><i style="left:calc('+pos+'% - 3px)"></i></div><div class="iq-sc"><span>70</span><span>85</span><span>100</span><span>115</span><span>130</span><span>150</span></div>'
+        +'<div class="iq-stats"><span>Số câu đúng <b>'+c.ok+'/20</b></span><span>Thời gian <b>'+fmt(sec)+'</b></span><span>Xếp hạng <b>'+(rk?rk.rk+'/'+rank().length:'—')+'</b></span></div></div>'
+        +'<div class="iq-act" style="justify-content:center"><button type="button" class="pgo" id="iqAgain">Chơi lại (câu hỏi mới)</button><button type="button" class="pbtn" id="iqRv">Xem đáp án</button></div><div id="iqRvBox"></div><p class="iq-note">Chỉ số IQ vui chỉ mang tính giải trí, không phải kết quả kiểm tra IQ chính thức.</p></div>';
+      $("iqAgain").onclick=start;
+      $("iqRv").onclick=function(){$("iqRvBox").innerHTML='<ol class="iq-rv">'+QS.map(function(q,i){var ok=ans[i]===q.k;return '<li class="'+(ok?'ok':'no')+'">'+esc(q.q)+'<br>Đáp án đúng: <b>'+esc(q.o[q.k])+'</b>'+(ok?' ✓':' · Em chọn: '+(ans[i]>=0?esc(q.o[ans[i]]):'(bỏ trống)'))+'</li>'}).join("")+'</ol>'};
+      drawRank(r.ts)}
+    intro();drawRank();
   })();
 
   /* banner */
